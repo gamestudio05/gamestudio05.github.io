@@ -236,3 +236,6 @@ bigo.sg, 7id17wm5ly, RESELLER
 openx.com, 561470659, RESELLER, 6a698e2ec38604c6
 rubiconproject.com, 28409, RESELLER, 0bfd66d529a55807
 monetrix.ai, 10697, RESELLER
+
+# Liftoff Monetize (Vungle), publisher account 2026-12-02
+vungle.com, 6b10019319724f55b8bfa29b, DIRECT, c107d686becd2d77
