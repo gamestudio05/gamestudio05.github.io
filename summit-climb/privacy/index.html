@@ -51,7 +51,7 @@
 <div class="legal-band">
 <div class="wrap legal-band-inner">
 <h1>Summit Climb – Privacy Policy</h1>
-<p class="legal-date">Last updated: 3 December 2026</p>
+<p class="legal-date">Last updated: 12 December 2026</p>
 </div>
 </div>
 <div class="wrap legal-grid">
@@ -62,6 +62,8 @@
 <li><a href="#game-progress">Game progress and cloud save</a></li>
 <li><a href="#advertising">Advertising</a></li>
 <li><a href="#analytics">Analytics (Google Analytics for Firebase)</a></li>
+<li><a href="#install-measurement">Install measurement (AppsFlyer and Meta)</a></li>
+<li><a href="#crash-reports">Ad SDK crash reports (Sentry)</a></li>
 <li><a href="#in-app-purchases">In-app purchases</a></li>
 <li><a href="#what-the-game-does-not-do">What the game does not do</a></li>
 <li><a href="#delete-your-data">Deleting your data</a></li>
@@ -98,7 +100,20 @@
 <li>optional reward videos that you choose to watch (for example a full fuel tank, double coins or free coins);</li>
 <li>occasionally, a full-screen ad between runs.</li>
 </ul>
-<p>Ads are arranged by <strong>Unity LevelPlay</strong> (formerly ironSource, run by Unity Technologies), which picks an ad from these ad networks:</p>
+<p>Ads are arranged by two ad mediation services, each of which picks an ad from several ad networks.</p>
+<p><strong>Reward videos</strong> are arranged by <strong>Appodeal</strong> (Appodeal, Inc.: <a href="https://appodeal.com/privacy-policy/">privacy policy</a>), from these ad networks:</p>
+<ul>
+<li><strong>AppLovin</strong>: <a href="https://legal.applovin.com/privacy/">privacy policy</a></li>
+<li><strong>Meta Audience Network</strong>, Meta Platforms: <a href="https://www.facebook.com/privacy/policy/">privacy policy</a></li>
+<li><strong>Mintegral</strong>: <a href="https://www.mintegral.com/en/privacy">privacy policy</a></li>
+<li><strong>Moloco</strong>: <a href="https://www.moloco.com/terms-and-policies/privacy-portal">privacy policy</a></li>
+<li><strong>Bigo Ads</strong>: <a href="https://www.bigossp.com/privacy">privacy policy</a></li>
+<li><strong>DT Exchange</strong>, Digital Turbine: <a href="https://www.digitalturbine.com/privacy-policy">privacy policy</a></li>
+<li><strong>BidMachine</strong>: <a href="https://www.bidmachine.com/privacy-policy">privacy policy</a></li>
+<li><strong>Bidon</strong>: <a href="https://www.bidon.org/privacy-policy">privacy policy</a></li>
+</ul>
+<p>We can switch reward videos back to Unity LevelPlay at any time without an app update; this policy then still applies.</p>
+<p><strong>Full-screen ads between runs</strong> (and reward videos, when they are switched to it) are arranged by <strong>Unity LevelPlay</strong> (formerly ironSource, run by Unity Technologies), from these ad networks:</p>
 <ul>
 <li><strong>Unity Ads</strong> and <strong>LevelPlay (ironSource Ads)</strong>, Unity Technologies: <a href="https://unity.com/legal/game-player-and-app-user-privacy-policy">privacy policy for players</a></li>
 <li><strong>Google AdMob</strong>, Google LLC: <a href="https://policies.google.com/technologies/ads">how Google uses information for advertising</a></li>
@@ -106,13 +121,14 @@
 <li><strong>Liftoff Monetize</strong> (formerly Vungle), Liftoff Mobile: <a href="https://liftoff.io/privacy-policy/">privacy policy</a></li>
 <li><strong>InMobi</strong>: <a href="https://www.inmobi.com/privacy-policy">privacy policy</a></li>
 <li><strong>Yandex Advertising Network</strong>, Yandex: <a href="https://yandex.com/legal/confidential/">privacy policy</a></li>
+<li><strong>DT Exchange</strong>, Digital Turbine: <a href="https://www.digitalturbine.com/privacy-policy">privacy policy</a></li>
 </ul>
 <p>To show and measure ads, and to prevent fraud, these companies may collect your device's advertising ID, IP address, approximate location, device and app information and how you interact with ads. Each of them handles that information under its own privacy policy, linked above.</p>
-<p>Where the law requires consent (for example in the European Economic Area, the United Kingdom and Switzerland), the game asks for it with Google's consent form before any ad is loaded, and only shows personalised ads if you agree. You can change your choice at any time in Settings &gt; AD PRIVACY CHOICES. During many ads you can also open the ad network's own privacy controls with the info button. Anywhere, you can reset or delete your advertising ID, or opt out of ads personalisation, in your phone's settings (Settings &gt; Google &gt; Ads, or Settings &gt; Privacy &gt; Ads).</p>
+<p>Where the law requires consent (for example in the European Economic Area, the United Kingdom and Switzerland), the game asks for it with a consent form (Appodeal's form while reward videos come from Appodeal, otherwise Google's form) before any ad is loaded, and only shows personalised ads if you agree. Your answer is passed on to both ad mediation services and to analytics. You can change your choice at any time in Settings &gt; AD PRIVACY CHOICES. During many ads you can also open the ad network's own privacy controls with the info button. Anywhere, you can reset or delete your advertising ID, or opt out of ads personalisation, in your phone's settings (Settings &gt; Google &gt; Ads, or Settings &gt; Privacy &gt; Ads).</p>
 <p>The game is registered with its ad networks as not directed at children.</p>
 
 <h2 id="analytics">Analytics (Google Analytics for Firebase)</h2>
-<p>To understand how the game is played and to find and fix problems, the game uses <strong>Google Analytics for Firebase</strong>. It is switched off for players in the European Economic Area, the United Kingdom and Switzerland, and whenever the game cannot tell which country the phone is in (from the SIM card, mobile network or region setting). Elsewhere it collects:</p>
+<p>To understand how the game is played and to find and fix problems, the game uses <strong>Google Analytics for Firebase</strong>. In the European Economic Area, the United Kingdom and Switzerland, and whenever the game cannot tell which country the phone is in (from the SIM card, mobile network or region setting), it runs only if you agree on the consent form. It collects:</p>
 <ul>
 <li>app usage events (for example when you start or finish a run);</li>
 <li>an app instance ID, a random identifier for this installation of the game;</li>
@@ -122,6 +138,17 @@
 </ul>
 <p>This information is not linked to your name or to any account, and it never includes your driver photo or portrait. It is sent to and processed by Google on our behalf. See <a href="https://firebase.google.com/support/privacy">Privacy and security in Firebase</a> and <a href="https://policies.google.com/technologies/partner-sites">how Google uses information from apps that use its services</a>. Analytics data is kept for a limited period under Google Analytics' data-retention settings and then deleted automatically.</p>
 
+<h2 id="install-measurement">Install measurement (AppsFlyer and Meta)</h2>
+<p>We advertise the game, including through Appodeal's campaigns on Facebook and Instagram. To learn which ads lead to installs and play, the game includes:</p>
+<ul>
+<li><strong>AppsFlyer</strong> (AppsFlyer Ltd.: <a href="https://www.appsflyer.com/legal/privacy-policy/">privacy policy</a>), an attribution service run on Appodeal's AppsFlyer account;</li>
+<li>the <strong>Meta SDK</strong> (Meta Platforms: <a href="https://www.facebook.com/privacy/policy/">privacy policy</a>), which reports app installs and in-game events to Meta.</li>
+</ul>
+<p>They may collect your advertising ID, IP address, device and app information, the install referrer (which ad or store page led to the install), and in-game events such as opening the game, finishing runs and ad revenue. This is used to measure and improve advertising, not to identify you. The game does not log in to Facebook and does not receive your Facebook profile. Where consent is required, these services follow your answer on the consent form.</p>
+
+<h2 id="crash-reports">Ad SDK crash reports (Sentry)</h2>
+<p>The Appodeal SDK uses <strong>Sentry</strong> (Functional Software, Inc.: <a href="https://sentry.io/privacy/">privacy policy</a>) to send crash and error reports about the ad SDK, with device and app information, so Appodeal can fix problems.</p>
+
 <h2 id="in-app-purchases">In-app purchases</h2>
 <p>The STORE sells coin packs, a Starter Pack and Remove Ads. Payments are made through <strong>Google Play Billing</strong>; the game never sees your card or payment details. The game keeps only a record of each purchase (the purchase token Google Play issues) on your phone, so that a purchase is delivered exactly once.</p>
 
@@ -129,7 +156,7 @@
 <ul>
 <li>No account with us. Signing in is only through Google Play Games, and is optional.</li>
 <li>No name, email address, phone number or contacts.</li>
-<li>No precise location.</li>
+<li>No precise location; the game does not ask for location permission.</li>
 <li>Your driver photo and portrait are never part of any ad request or analytics event.</li>
 <li>We do not sell personal information.</li>
 </ul>
